@@ -34,5 +34,14 @@ Aplicación web multicontenedor (Frontend React + Vite en Nginx, Backend Node.js
    - **Contraseña:** la definida en `DB_PASSWORD` dentro de `.env`
    - **Base de datos:** `tienda`
 
+## Comandos útiles
+| Comando | Descripción |
+| --- | --- |
+| `docker compose config` | Valida el `compose.yaml` y las variables del `.env` |
+| `docker compose up -d --build` | Construye las imágenes y levanta los servicios en segundo plano |
+| `docker compose ps` | Muestra el estado y salud (`healthy`) de los contenedores |
+| `docker compose logs -f api` | Muestra los registros en vivo de la API |
+| `docker compose down` | Detiene y elimina contenedores y red conservando el volumen `datos` |
+
 ## Autor
 Juan Manuel Barreiro Polo · Ficha de origen 3407799
