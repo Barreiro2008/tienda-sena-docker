@@ -23,5 +23,16 @@ Aplicación web multicontenedor (Frontend React + Vite en Nginx, Backend Node.js
 - https://hub.docker.com/r/barreiro09/api-tienda
 - https://hub.docker.com/r/barreiro09/web-tienda
 
+## Prueba de persistencia y Adminer
+1. Registra un producto desde `http://localhost:8085`.
+2. Ejecuta `docker compose down` y luego `docker compose up -d`.
+3. Recarga `http://localhost:8085`: los datos se conservan en el volumen nombrado `datos` (`/var/lib/mysql`).
+4. Para inspeccionar la base de datos en Adminer (`http://localhost:8081`):
+   - **Sistema:** MySQL
+   - **Servidor:** `db`
+   - **Usuario:** `root`
+   - **Contraseña:** la definida en `DB_PASSWORD` dentro de `.env`
+   - **Base de datos:** `tienda`
+
 ## Autor
 Juan Manuel Barreiro Polo · Ficha de origen 3407799
